@@ -1,7 +1,6 @@
 # API Sentinel
 
-A developer-focused API Reliability, Monitoring, and Developer Platform — frontend-only portfolio project.
-
+A developer-focused API Reliability, Monitoring, and Developer Platform 
 ## Tech Stack
 
 - React 18 + Vite
@@ -60,6 +59,3 @@ src/
 └── utils/          # Helpers
 ```
 
-## Note
-
-This is **frontend-only**. No backend, API calls, or database connections. All data is mock/simulated local state.
