@@ -1,0 +1,48 @@
+.auth-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.auth-layout-brand {
+  background: var(--color-bg-sidebar);
+  color: var(--color-text-inverse);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-12);
+}
+
+.auth-layout-brand h1 {
+  font-size: var(--text-3xl);
+  color: white;
+  margin-bottom: var(--space-3);
+}
+
+.auth-layout-brand p {
+  color: #94a3b8;
+  font-size: var(--text-lg);
+}
+
+.auth-layout-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8);
+  background: var(--color-bg);
+}
+
+@media (max-width: 768px) {
+  .auth-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-layout-brand {
+    padding: var(--space-8) var(--space-6);
+    text-align: center;
+  }
+
+  .auth-layout-brand h1 {
+    font-size: var(--text-2xl);
+  }
+}

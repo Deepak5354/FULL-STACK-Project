@@ -1,0 +1,80 @@
+.create-api-steps {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  overflow-x: auto;
+}
+
+.step-indicator {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-muted);
+  flex: 1;
+  min-width: 140px;
+}
+
+.step-indicator.active { background: var(--color-primary-light); }
+.step-indicator.done .step-num { background: var(--color-success); color: white; }
+
+.step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.step-indicator.active .step-num {
+  background: var(--color-primary);
+  color: white;
+}
+
+.step-label {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.create-api-form .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.create-api-actions {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.review-list {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.review-list dt {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.review-list dd { font-weight: 500; }
+
+.review-section h3 { margin-bottom: var(--space-4); }
+
+.flex-1 { flex: 1; }
+
+@media (max-width: 640px) {
+  .create-api-steps { flex-direction: column; }
+  .review-list { grid-template-columns: 1fr; }
+}

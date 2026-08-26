@@ -1,0 +1,30 @@
+const { env } = require('../config/env');
+
+/**
+ * Logs incoming requests (method, path, status, duration).
+ * Does not log request bodies to avoid leaking secrets.
+ */
+function requestLogger(req, res, next) {
+  if (env.nodeEnv === 'test') {
+    return next();
+  }
+
+  const start = Date.now();
+
+  res.on('finish', () => {
+    const duration = Date.now() - start;
+    const log = `[${new Date().toISOString()}] ${req.method} ${req.originalUrl} ${res.statusCode} ${duration}ms`;
+
+    if (res.statusCode >= 500) {
+      console.error(log);
+    } else if (res.statusCode >= 400) {
+      console.warn(log);
+    } else {
+      console.log(log);
+    }
+  });
+
+  next();
+}
+
+module.exports = requestLogger;

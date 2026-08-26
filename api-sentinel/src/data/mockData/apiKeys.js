@@ -1,0 +1,61 @@
+export const apiKeys = [
+  {
+    id: 'key-1',
+    name: 'Production Backend',
+    prefix: 'sk_live_',
+    suffix: '9A21',
+    environment: 'production',
+    status: 'active',
+    createdAt: '2026-01-15T10:00:00Z',
+    lastUsed: '2026-08-25T14:30:00Z',
+    apiId: 'api-1',
+  },
+  {
+    id: 'key-2',
+    name: 'Mobile App',
+    prefix: 'sk_live_',
+    suffix: '7F83',
+    environment: 'production',
+    status: 'active',
+    createdAt: '2026-02-20T14:30:00Z',
+    lastUsed: '2026-08-25T13:45:00Z',
+    apiId: 'api-2',
+  },
+  {
+    id: 'key-3',
+    name: 'Staging Tests',
+    prefix: 'sk_test_',
+    suffix: '4B12',
+    environment: 'staging',
+    status: 'active',
+    createdAt: '2026-03-10T09:00:00Z',
+    lastUsed: '2026-08-24T18:00:00Z',
+    apiId: null,
+  },
+  {
+    id: 'key-4',
+    name: 'Legacy Integration',
+    prefix: 'sk_live_',
+    suffix: '2C99',
+    environment: 'production',
+    status: 'revoked',
+    createdAt: '2025-11-05T08:00:00Z',
+    lastUsed: '2026-07-01T12:00:00Z',
+    apiId: 'api-3',
+  },
+  {
+    id: 'key-5',
+    name: 'Sandbox Dev',
+    prefix: 'sk_test_',
+    suffix: '8E44',
+    environment: 'sandbox',
+    status: 'active',
+    createdAt: '2026-06-01T11:00:00Z',
+    lastUsed: '2026-08-25T10:00:00Z',
+    apiId: null,
+  },
+];
+
+export function maskKey(prefix, suffix) {
+  return `${prefix}••••••••••${suffix}`;
+}

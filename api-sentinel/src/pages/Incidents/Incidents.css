@@ -1,0 +1,9 @@
+.incidents-filters {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.incidents-filters .select-group {
+  min-width: 160px;
+}

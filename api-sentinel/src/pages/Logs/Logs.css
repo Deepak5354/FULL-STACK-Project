@@ -1,0 +1,33 @@
+.logs-filters {
+  display: flex;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.logs-filters .select-group {
+  min-width: 140px;
+}
+
+.status-code {
+  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
+.status-code.ok { color: var(--color-success); }
+.status-code.warn { color: var(--color-warning); }
+.status-code.error { color: var(--color-danger); }
+
+.http-method {
+  font-weight: 600;
+  font-size: var(--text-xs);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+}
+
+.method-get { background: #ecfdf5; color: #059669; }
+.method-post { background: #eff6ff; color: #2563eb; }
+.method-put { background: #fffbeb; color: #d97706; }
+.method-patch { background: #faf5ff; color: #7c3aed; }

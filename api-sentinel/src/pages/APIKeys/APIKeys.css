@@ -1,0 +1,12 @@
+.key-mask {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  background: var(--color-bg-muted);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.env-tag {
+  text-transform: capitalize;
+  font-size: var(--text-sm);
+}

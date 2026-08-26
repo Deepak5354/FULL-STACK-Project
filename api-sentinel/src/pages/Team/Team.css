@@ -1,0 +1,5 @@
+.role-tag {
+  text-transform: capitalize;
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
